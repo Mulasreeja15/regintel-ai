@@ -1,0 +1,15 @@
+.lab{border:1px solid var(--line);border-radius:16px;padding:clamp(16px,4vw,36px);margin-bottom:34px}
+.lab h3{margin:6px 0}.lab p{margin:10px 0 18px}
+.lab label{display:block;margin:12px 0;font-weight:bold;font-size:15px}
+.lab select,.lab input{display:block;width:100%;margin-top:6px;accent-color:var(--a);background:var(--bg);color:var(--fg);padding:10px;font:inherit;font-weight:400;border-radius:7px;border:1px solid var(--line)}
+.lab input{padding:0}.lab input[type=checkbox]{display:inline;width:auto}
+.lab .pair{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.lab details{margin-top:18px;color:var(--text);font-size:15px}
+.lab summary{cursor:pointer;color:var(--a)}.lab output{display:block;margin:12px 0}
+.lab blockquote{border-left:3px solid var(--a);padding:0 0 0 14px;margin:8px 0 12px;color:var(--text)}
+#scan{width:100%;margin:0;border-radius:9px;image-rendering:pixelated} .lab a{color:var(--a);text-decoration:underline}
+.lab .paper{padding:20px;background:color-mix(in srgb,var(--a) 8%,var(--bg));border-radius:9px}
+.lab button{border:1px solid var(--a);padding:6px 14px;border-radius:6px;margin:4px 8px 0 0}
+.lab button[aria-pressed=true]{background:var(--a);color:var(--bg)}
+@media(max-width:740px){.lab .pair{display:block}.lab select{font-size:14px}}
+table{width:100%;font-size:14px;text-align:center;border-collapse:collapse}td,th{border:1px solid var(--line);padding:4px}.lab details{overflow:auto}.lab>a{display:inline-block;margin-top:16px;font-size:15px}

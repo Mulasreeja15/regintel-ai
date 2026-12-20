@@ -1,0 +1,11 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>RegIntel AI</title><style>body{--bg:#121120;--a:#c5aeff;--line:#4d4568;--text:#ccc9df;background:var(--bg);color:white;max-width:900px;margin:6vh auto;padding:10px;font:17px/1.6 system-ui}*{box-sizing:border-box}button{background:none;color:inherit;cursor:pointer}small{color:var(--a)}h3{font-size:32px}</style><link rel=stylesheet href=lab.css><main><div class=lab>
+<small>Interactive prototype · Information retrieval</small>
+<h3>RegIntel AI</h3>
+<p>Which internal policy needs to change when a regulator shortens a deadline? Compare a fictional rule against a policy manual and review the evidence.</p>
+<div class=pair><div>
+<label>Sample regulation<select id=rule><option>Incident notification</option><option>Customer complaints</option><option>Loan disclosures</option></select></label>
+<label>New deadline · <span id=days></span><input type=range min=1 max=30 value=3 id=limit></label>
+<small id=ref></small><blockquote id=clause></blockquote></div>
+<div class=paper><small id=policy></small><blockquote id=quote></blockquote><output id=edit></output><output id=gap aria-live=polite></output>
+<button id=review>Flag for review</button><button id=clear>Clear flag</button><output id=statusText></output><button id=exportReview>Export review</button></div></div>
+<details><summary>Inspect retrieval and scope</summary><p>BM25 ranks four sample clauses by keyword overlap. A separate rule compares the two deadlines in calendar days. Flags stay in this tab until reload. The examples are fictional and require human review.</p><div id=ranks></div><a href="RegIntel-NOTICE.txt">Source credit and MIT license</a></details></div></main><script src="changes.js"></script><script src=app.js></script></html>
