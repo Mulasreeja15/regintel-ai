@@ -1,4 +1,4 @@
-# RegIntel
+# Regulatory Intelligence with Hybrid RAG & Agentic Workflows
 
 Review proposed policy changes against the original clause. The examples below replay 18 fictional requests through the review workflow.
 
