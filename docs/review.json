@@ -1,0 +1,10 @@
+{
+  "edit": "Suggested edit · Replace “within 10 days” with “within 3 days”.",
+  "scope": "Fictional exercise",
+  "rule": "Notify customers of a security incident within 3 days.",
+  "policy": "Closest policy · IT-17",
+  "evidence": "Notify affected customers of a security incident within 10 days.",
+  "comparison": "Shorten the policy deadline by 7 days.",
+  "flagged": true,
+  "ranking": "BM25 scores · IT-17  4.24  /  IT-22  0.68  /  OP-12  0.00  /  CR-04  0.00"
+}

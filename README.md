@@ -2,6 +2,18 @@
 
 RegIntel helps reviewers see how a proposed deadline affects an internal policy. It finds the closest clause, highlights the difference in days and suggests wording when the policy needs a shorter deadline.
 
+## Policy review example
+
+![RegIntel dashboard with the incident notification scenario flagged for review](docs/policy-review.png)
+
+The fictional rule requires notification within **3 days**. Policy IT-17 allows **10 days**, so RegIntel recommends shortening the deadline by **7 days**.
+
+### Retrieval results
+
+![BM25 scores for four clauses, with IT-17 ranked first at 4.24 and IT-22 second at 0.68](docs/retrieval.png)
+
+[View the exported JSON review](docs/review.json) with the source clause, suggested edit, ranking and review flag.
+
 ## Try a policy review
 
 1. Open `index.html` and select **Incident notification**.
