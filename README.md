@@ -1,5 +1,7 @@
 # Regulatory Intelligence with Hybrid RAG & Agentic Workflows
 
+[Try RegIntel live](https://sreeja-ml-demos.lustroustrout2049.chatgpt.site/regintel) · Search sample policies or your own text and export cited passages.
+
 Review proposed policy changes against the original clause. The examples below replay 18 fictional requests through the review workflow.
 
 ## Screenshots
