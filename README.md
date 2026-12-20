@@ -1,6 +1,15 @@
-# RegIntel AI
+# RegIntel AI — Regulatory Change Analysis with Hybrid Search & Reranking
 
 **When two search methods disagree, should the system still suggest a policy edit?** RegIntel turns that question into a review queue. A draft needs a retrievable source, a clear deadline and enough agreement between rankers.
+
+## Live browser demo
+
+Ask a new question against 12 sample policies or paste up to 24 clauses. The browser uses MiniLM cosine similarity with an English WordPiece tokenizer and a 128-token cap. The hybrid ranking and review workflow runs separately in Python. Inputs stay on the device. From the repository root, run the following with Python 3 and open http://localhost:8000. The setup script downloads hash-verified model and runtime files.
+
+    python setup_browser.py
+    python -m http.server 8000 --bind 127.0.0.1
+
+![Live demo](docs/live.png)
 
 ![Interactive evidence explorer](docs/benchmark.png)
 

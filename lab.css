@@ -22,3 +22,13 @@ table{width:100%;font-size:14px;text-align:center;border-collapse:collapse}td,th
 .study img{width:132px;height:132px;border-radius:8px}
 .study .heat{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .study .heat div{flex:1;min-width:165px}
+.lab h3{font-size:clamp(24px,3vw,34px);line-height:1.22;letter-spacing:-.035em;margin:10px 0 16px}
+.livebox{background:linear-gradient(125deg,#936bfc18,#7b52cd09);border-radius:14px;padding:20px;margin:16px 0;border:1px solid var(--line)}
+.livebox textarea{display:block;width:100%;box-sizing:border-box;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:8px}
+.livebox button,.livebox input::file-selector-button{background:var(--a);color:var(--bg);font:bold 15px sans-serif;padding:12px 17px;border-radius:7px;border:none;cursor:pointer;margin-right:10px}
+.livebox progress{display:block;width:100%;accent-color:var(--a);margin-bottom:6px}
+.livebox input{box-sizing:border-box;max-width:100%}
+.livebox output{overflow-wrap:anywhere}
+#steelPreview{width:112px;height:112px;margin:0;border-radius:9px;image-rendering:pixelated}
+#steelPreview[hidden]{display:none}
+.lab .sim{border-top:1px solid var(--line);padding-top:16px;margin-bottom:16px}
