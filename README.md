@@ -1,6 +1,14 @@
-# RegIntel AI — Regulatory Change Analysis with Hybrid Search & Reranking
+# RegIntel
 
-**When two search methods disagree, should the system still suggest a policy edit?** RegIntel turns that question into a review queue. A draft needs a retrievable source, a clear deadline and enough agreement between rankers.
+Review proposed policy changes against the original clause. The examples below replay 18 fictional requests through the review workflow.
+
+## Screenshots
+
+<img width="32%" alt="Review queue" src="screen0.jpg"> <img width="32%" alt="Source clause" src="screen1.jpg"> <img width="32%" alt="Rank disagreement" src="screen2.jpg"> 
+
+Review queue · Source clause · Rank disagreement
+
+Download [explore.html](explore.html) and open it in a browser to explore these saved results offline.
 
 ## Who can approve a policy change?
 
@@ -49,16 +57,13 @@ After installing pipeline/requirements.txt, run from the pipeline directory. The
 
 Import a small text file, inspect the five closest clauses and export line-numbered evidence as JSON. The browser uses standard MiniLM. The Python command uses prefixed MiniLM by default and accepts --e5.
 
-![Search results with source lines and export](docs/review.png)
 
 Ask a new question against 12 sample policies or paste up to 24 clauses. The browser uses MiniLM cosine similarity with an English WordPiece tokenizer and a 128-token cap. The hybrid ranking and review workflow runs separately in Python. Inputs stay on the device. From the repository root, run the following with Python 3 and open http://localhost:8000. The setup script downloads hash-verified model and runtime files.
 
     python setup_browser.py
     python -m http.server 8000 --bind 127.0.0.1
 
-![Live demo](docs/live.png)
 
-![Interactive evidence explorer](docs/benchmark.png)
 
 ## Where the review gate matters
 
