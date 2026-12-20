@@ -1,0 +1,1002 @@
+{
+  "metrics": {
+    "keyword": {
+      "top1": 6,
+      "top3": 6,
+      "mrr5": 0.375
+    },
+    "dense": {
+      "top1": 15,
+      "top3": 16,
+      "mrr5": 0.969
+    },
+    "hybrid": {
+      "top1": 15,
+      "top3": 16,
+      "mrr5": 0.969
+    },
+    "reranked": {
+      "top1": 14,
+      "top3": 15,
+      "mrr5": 0.922
+    },
+    "issued": 12,
+    "correct": 12,
+    "escalated": 6,
+    "unmatched_escalated": 2
+  },
+  "rows": [
+    {
+      "question": "Notify affected customers of a security incident",
+      "days": 3,
+      "keyword": [
+        "IT-17"
+      ],
+      "dense": [
+        "IT-17",
+        "IT-40",
+        "OP-12",
+        "OP-13",
+        "IT-22",
+        "OP-21"
+      ],
+      "hybrid": [
+        "IT-17",
+        "IT-40",
+        "OP-12",
+        "OP-13",
+        "IT-22"
+      ],
+      "ranked": [
+        [
+          "IT-17",
+          10.719043731689453
+        ],
+        [
+          "IT-40",
+          6.476650714874268
+        ],
+        [
+          "IT-22",
+          -10.437952995300293
+        ],
+        [
+          "OP-12",
+          -10.529214859008789
+        ],
+        [
+          "OP-13",
+          -10.728581428527832
+        ]
+      ],
+      "reranked": [
+        "IT-17",
+        "IT-40",
+        "IT-22",
+        "OP-12",
+        "OP-13"
+      ],
+      "action": "Shorten by 7 day(s)",
+      "citation": "IT-17",
+      "quote": "Notify affected customers of a security incident within 10 days.",
+      "gap": 7,
+      "expected": "IT-17"
+    },
+    {
+      "question": "Acknowledge customer complaints",
+      "days": 5,
+      "keyword": [
+        "OP-12"
+      ],
+      "dense": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "OP-21",
+        "CR-08",
+        "IT-40"
+      ],
+      "hybrid": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "OP-21",
+        "CR-08"
+      ],
+      "ranked": [
+        [
+          "OP-12",
+          8.79603385925293
+        ],
+        [
+          "OP-13",
+          -1.6311931610107422
+        ],
+        [
+          "IT-17",
+          -10.641790390014648
+        ],
+        [
+          "CR-08",
+          -11.111320495605469
+        ],
+        [
+          "OP-21",
+          -11.292434692382812
+        ]
+      ],
+      "reranked": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "CR-08",
+        "OP-21"
+      ],
+      "action": "Shorten by 2 day(s)",
+      "citation": "OP-12",
+      "quote": "Acknowledge customer complaints in writing within 7 days.",
+      "gap": 2,
+      "expected": "OP-12"
+    },
+    {
+      "question": "Send loan disclosures to new borrowers",
+      "days": 4,
+      "keyword": [
+        "CR-04"
+      ],
+      "dense": [
+        "CR-04",
+        "CR-17",
+        "CR-08",
+        "OP-12",
+        "DS-02",
+        "IT-17"
+      ],
+      "hybrid": [
+        "CR-04",
+        "CR-17",
+        "CR-08",
+        "OP-12",
+        "DS-02"
+      ],
+      "ranked": [
+        [
+          "CR-04",
+          10.579083442687988
+        ],
+        [
+          "CR-17",
+          -10.582454681396484
+        ],
+        [
+          "CR-08",
+          -10.60476303100586
+        ],
+        [
+          "DS-02",
+          -11.55163860321045
+        ],
+        [
+          "OP-12",
+          -11.570116996765137
+        ]
+      ],
+      "reranked": [
+        "CR-04",
+        "CR-17",
+        "CR-08",
+        "DS-02",
+        "OP-12"
+      ],
+      "action": "Deadline already met by policy",
+      "citation": "CR-04",
+      "quote": "Send loan disclosures to new borrowers within 3 days.",
+      "gap": -1,
+      "expected": "CR-04"
+    },
+    {
+      "question": "When do we tell clients about a breach?",
+      "days": 2,
+      "keyword": [],
+      "dense": [
+        "IT-17",
+        "CR-04",
+        "OP-13",
+        "OP-12",
+        "IT-40",
+        "IT-22"
+      ],
+      "hybrid": [
+        "IT-17",
+        "CR-04",
+        "OP-13",
+        "OP-12",
+        "IT-40"
+      ],
+      "ranked": [
+        [
+          "OP-13",
+          -11.135205268859863
+        ],
+        [
+          "OP-12",
+          -11.307402610778809
+        ],
+        [
+          "IT-40",
+          -11.317814826965332
+        ],
+        [
+          "IT-17",
+          -11.422407150268555
+        ],
+        [
+          "CR-04",
+          -11.490130424499512
+        ]
+      ],
+      "reranked": [
+        "OP-13",
+        "OP-12",
+        "IT-40",
+        "IT-17",
+        "CR-04"
+      ],
+      "action": "Human review",
+      "reason": "Weak match or competing clauses",
+      "expected": "IT-17"
+    },
+    {
+      "question": "Report a breach to the regulator",
+      "days": 2,
+      "keyword": [],
+      "dense": [
+        "IT-40",
+        "OP-13",
+        "IT-22",
+        "IT-17",
+        "OP-12",
+        "CR-04"
+      ],
+      "hybrid": [
+        "IT-40",
+        "OP-13",
+        "IT-22",
+        "IT-17",
+        "OP-12"
+      ],
+      "ranked": [
+        [
+          "IT-40",
+          -8.465770721435547
+        ],
+        [
+          "OP-13",
+          -10.813460350036621
+        ],
+        [
+          "OP-12",
+          -11.12338638305664
+        ],
+        [
+          "IT-17",
+          -11.283361434936523
+        ],
+        [
+          "IT-22",
+          -11.414898872375488
+        ]
+      ],
+      "reranked": [
+        "IT-40",
+        "OP-13",
+        "OP-12",
+        "IT-17",
+        "IT-22"
+      ],
+      "action": "Human review",
+      "reason": "Weak match or competing clauses",
+      "expected": "IT-40"
+    },
+    {
+      "question": "How quickly must a complaint be resolved?",
+      "days": 20,
+      "keyword": [],
+      "dense": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "IT-22",
+        "IT-40",
+        "CR-08"
+      ],
+      "hybrid": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "IT-22",
+        "IT-40"
+      ],
+      "ranked": [
+        [
+          "OP-13",
+          0.9522109627723694
+        ],
+        [
+          "OP-12",
+          -9.362794876098633
+        ],
+        [
+          "IT-22",
+          -11.256061553955078
+        ],
+        [
+          "IT-40",
+          -11.277717590332031
+        ],
+        [
+          "IT-17",
+          -11.329042434692383
+        ]
+      ],
+      "reranked": [
+        "OP-13",
+        "OP-12",
+        "IT-22",
+        "IT-40",
+        "IT-17"
+      ],
+      "action": "Shorten by 10 day(s)",
+      "citation": "OP-13",
+      "quote": "Resolve a customer complaint and send a final decision within 30 days.",
+      "gap": 10,
+      "expected": "OP-13"
+    },
+    {
+      "question": "Delete my personal information",
+      "days": 14,
+      "keyword": [],
+      "dense": [
+        "DS-09",
+        "DS-02",
+        "IT-25",
+        "IT-22",
+        "CR-04",
+        "IT-17"
+      ],
+      "hybrid": [
+        "DS-09",
+        "DS-02",
+        "IT-25",
+        "IT-22",
+        "CR-04"
+      ],
+      "ranked": [
+        [
+          "DS-09",
+          4.1351165771484375
+        ],
+        [
+          "DS-02",
+          -10.673599243164062
+        ],
+        [
+          "IT-25",
+          -11.534811019897461
+        ],
+        [
+          "IT-22",
+          -11.560976028442383
+        ],
+        [
+          "CR-04",
+          -11.584037780761719
+        ]
+      ],
+      "reranked": [
+        "DS-09",
+        "DS-02",
+        "IT-25",
+        "IT-22",
+        "CR-04"
+      ],
+      "action": "Shorten by 7 day(s)",
+      "citation": "DS-09",
+      "quote": "Erase personal data after a verified deletion request within 21 days.",
+      "gap": 7,
+      "expected": "DS-09"
+    },
+    {
+      "question": "Request a copy of personal data",
+      "days": 10,
+      "keyword": [
+        "DS-02"
+      ],
+      "dense": [
+        "DS-02",
+        "DS-09",
+        "IT-22",
+        "OP-21",
+        "CR-04",
+        "IT-25"
+      ],
+      "hybrid": [
+        "DS-02",
+        "DS-09",
+        "IT-22",
+        "OP-21",
+        "CR-04"
+      ],
+      "ranked": [
+        [
+          "DS-02",
+          7.949665069580078
+        ],
+        [
+          "DS-09",
+          0.30841487646102905
+        ],
+        [
+          "CR-04",
+          -11.577840805053711
+        ],
+        [
+          "OP-21",
+          -11.580759048461914
+        ],
+        [
+          "IT-22",
+          -11.591079711914062
+        ]
+      ],
+      "reranked": [
+        "DS-02",
+        "DS-09",
+        "CR-04",
+        "OP-21",
+        "IT-22"
+      ],
+      "action": "Shorten by 5 day(s)",
+      "citation": "DS-02",
+      "quote": "Respond to a request for a copy of personal data within 15 days.",
+      "gap": 5,
+      "expected": "DS-02"
+    },
+    {
+      "question": "Pay back a double charge on a card",
+      "days": 4,
+      "keyword": [],
+      "dense": [
+        "OP-21",
+        "OP-13",
+        "CR-08",
+        "CR-17",
+        "IT-40",
+        "IT-22"
+      ],
+      "hybrid": [
+        "OP-21",
+        "OP-13",
+        "CR-08",
+        "CR-17",
+        "IT-40"
+      ],
+      "ranked": [
+        [
+          "OP-21",
+          -7.8584818840026855
+        ],
+        [
+          "CR-08",
+          -11.558445930480957
+        ],
+        [
+          "OP-13",
+          -11.584802627563477
+        ],
+        [
+          "IT-40",
+          -11.59168529510498
+        ],
+        [
+          "CR-17",
+          -11.604247093200684
+        ]
+      ],
+      "reranked": [
+        "OP-21",
+        "CR-08",
+        "OP-13",
+        "IT-40",
+        "CR-17"
+      ],
+      "action": "Human review",
+      "reason": "Weak match or competing clauses",
+      "expected": "OP-21"
+    },
+    {
+      "question": "Remove login permissions when an employee leaves",
+      "days": 1,
+      "keyword": [],
+      "dense": [
+        "IT-25",
+        "DS-09",
+        "IT-17",
+        "IT-40",
+        "CR-04",
+        "DS-02"
+      ],
+      "hybrid": [
+        "IT-25",
+        "DS-09",
+        "IT-17",
+        "IT-40",
+        "CR-04"
+      ],
+      "ranked": [
+        [
+          "DS-09",
+          -11.193400382995605
+        ],
+        [
+          "IT-25",
+          -11.336119651794434
+        ],
+        [
+          "IT-40",
+          -11.48094654083252
+        ],
+        [
+          "IT-17",
+          -11.482195854187012
+        ],
+        [
+          "CR-04",
+          -11.49589729309082
+        ]
+      ],
+      "reranked": [
+        "DS-09",
+        "IT-25",
+        "IT-40",
+        "IT-17",
+        "CR-04"
+      ],
+      "action": "Human review",
+      "reason": "Weak match or competing clauses",
+      "expected": "IT-25"
+    },
+    {
+      "question": "Notice for a declined credit application",
+      "days": 10,
+      "keyword": [
+        "CR-08"
+      ],
+      "dense": [
+        "CR-08",
+        "CR-17",
+        "OP-21",
+        "CR-04",
+        "OP-13",
+        "OP-12"
+      ],
+      "hybrid": [
+        "CR-08",
+        "CR-17",
+        "OP-21",
+        "CR-04",
+        "OP-13"
+      ],
+      "ranked": [
+        [
+          "CR-08",
+          8.443964004516602
+        ],
+        [
+          "OP-13",
+          -11.482405662536621
+        ],
+        [
+          "OP-21",
+          -11.558932304382324
+        ],
+        [
+          "CR-04",
+          -11.577587127685547
+        ],
+        [
+          "CR-17",
+          -11.586740493774414
+        ]
+      ],
+      "reranked": [
+        "CR-08",
+        "OP-13",
+        "OP-21",
+        "CR-04",
+        "CR-17"
+      ],
+      "action": "Shorten by 4 day(s)",
+      "citation": "CR-08",
+      "quote": "Send the rejection notice for a declined credit application within 14 days.",
+      "gap": 4,
+      "expected": "CR-08"
+    },
+    {
+      "question": "Get an updated loan balance statement",
+      "days": 5,
+      "keyword": [],
+      "dense": [
+        "CR-17",
+        "CR-04",
+        "OP-21",
+        "CR-08",
+        "DS-02",
+        "OP-12"
+      ],
+      "hybrid": [
+        "CR-17",
+        "CR-04",
+        "OP-21",
+        "CR-08",
+        "DS-02"
+      ],
+      "ranked": [
+        [
+          "CR-17",
+          8.376360893249512
+        ],
+        [
+          "CR-04",
+          -10.813602447509766
+        ],
+        [
+          "OP-21",
+          -11.554157257080078
+        ],
+        [
+          "CR-08",
+          -11.560258865356445
+        ],
+        [
+          "DS-02",
+          -11.569982528686523
+        ]
+      ],
+      "reranked": [
+        "CR-17",
+        "CR-04",
+        "OP-21",
+        "CR-08",
+        "DS-02"
+      ],
+      "action": "Shorten by 1 day(s)",
+      "citation": "CR-17",
+      "quote": "Provide an updated loan balance statement within 6 days.",
+      "gap": 1,
+      "expected": "CR-17"
+    },
+    {
+      "question": "Update the internal incident register",
+      "days": 1,
+      "keyword": [
+        "IT-22"
+      ],
+      "dense": [
+        "IT-22",
+        "IT-40",
+        "IT-17",
+        "DS-02",
+        "OP-13",
+        "CR-17"
+      ],
+      "hybrid": [
+        "IT-22",
+        "IT-40",
+        "IT-17",
+        "DS-02",
+        "OP-13"
+      ],
+      "ranked": [
+        [
+          "IT-22",
+          10.261577606201172
+        ],
+        [
+          "IT-40",
+          -4.594290733337402
+        ],
+        [
+          "IT-17",
+          -8.73859977722168
+        ],
+        [
+          "OP-13",
+          -11.318243026733398
+        ],
+        [
+          "DS-02",
+          -11.451650619506836
+        ]
+      ],
+      "reranked": [
+        "IT-22",
+        "IT-40",
+        "IT-17",
+        "OP-13",
+        "DS-02"
+      ],
+      "action": "Shorten by 1 day(s)",
+      "citation": "IT-22",
+      "quote": "Update the internal incident register within 2 days.",
+      "gap": 1,
+      "expected": "IT-22"
+    },
+    {
+      "question": "Customer complaint acknowledgement letter",
+      "days": 7,
+      "keyword": [],
+      "dense": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "OP-21",
+        "CR-08",
+        "IT-22"
+      ],
+      "hybrid": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "OP-21",
+        "CR-08"
+      ],
+      "ranked": [
+        [
+          "OP-12",
+          2.2951765060424805
+        ],
+        [
+          "OP-13",
+          -0.7100546956062317
+        ],
+        [
+          "IT-17",
+          -11.344449996948242
+        ],
+        [
+          "CR-08",
+          -11.405789375305176
+        ],
+        [
+          "OP-21",
+          -11.412957191467285
+        ]
+      ],
+      "reranked": [
+        "OP-12",
+        "OP-13",
+        "IT-17",
+        "CR-08",
+        "OP-21"
+      ],
+      "action": "Deadline already met by policy",
+      "citation": "OP-12",
+      "quote": "Acknowledge customer complaints in writing within 7 days.",
+      "gap": 0,
+      "expected": "OP-12"
+    },
+    {
+      "question": "How long to tell borrowers about their loan terms?",
+      "days": 3,
+      "keyword": [],
+      "dense": [
+        "CR-04",
+        "CR-17",
+        "CR-08",
+        "OP-12",
+        "OP-13",
+        "IT-17"
+      ],
+      "hybrid": [
+        "CR-04",
+        "CR-17",
+        "CR-08",
+        "OP-12",
+        "OP-13"
+      ],
+      "ranked": [
+        [
+          "CR-04",
+          4.713033676147461
+        ],
+        [
+          "CR-17",
+          -5.27911376953125
+        ],
+        [
+          "CR-08",
+          -10.704109191894531
+        ],
+        [
+          "OP-12",
+          -11.000354766845703
+        ],
+        [
+          "OP-13",
+          -11.193535804748535
+        ]
+      ],
+      "reranked": [
+        "CR-04",
+        "CR-17",
+        "CR-08",
+        "OP-12",
+        "OP-13"
+      ],
+      "action": "Deadline already met by policy",
+      "citation": "CR-04",
+      "quote": "Send loan disclosures to new borrowers within 3 days.",
+      "gap": 0,
+      "expected": "CR-04"
+    },
+    {
+      "question": "Erasure of data after deletion request",
+      "days": 15,
+      "keyword": [],
+      "dense": [
+        "DS-09",
+        "DS-02",
+        "IT-25",
+        "IT-22",
+        "OP-13",
+        "OP-21"
+      ],
+      "hybrid": [
+        "DS-09",
+        "DS-02",
+        "IT-25",
+        "IT-22",
+        "OP-13"
+      ],
+      "ranked": [
+        [
+          "DS-09",
+          5.135143280029297
+        ],
+        [
+          "DS-02",
+          -9.820037841796875
+        ],
+        [
+          "OP-13",
+          -11.397462844848633
+        ],
+        [
+          "IT-22",
+          -11.433446884155273
+        ],
+        [
+          "IT-25",
+          -11.437617301940918
+        ]
+      ],
+      "reranked": [
+        "DS-09",
+        "DS-02",
+        "OP-13",
+        "IT-22",
+        "IT-25"
+      ],
+      "action": "Shorten by 6 day(s)",
+      "citation": "DS-09",
+      "quote": "Erase personal data after a verified deletion request within 21 days.",
+      "gap": 6,
+      "expected": "DS-09"
+    },
+    {
+      "question": "Can I reserve a conference room?",
+      "days": 1,
+      "keyword": [],
+      "dense": [
+        "IT-25",
+        "IT-40",
+        "CR-08",
+        "CR-04",
+        "CR-17",
+        "IT-17"
+      ],
+      "hybrid": [
+        "IT-25",
+        "IT-40",
+        "CR-08",
+        "CR-04",
+        "CR-17"
+      ],
+      "ranked": [
+        [
+          "IT-25",
+          -11.573638916015625
+        ],
+        [
+          "IT-40",
+          -11.583784103393555
+        ],
+        [
+          "CR-17",
+          -11.5961275100708
+        ],
+        [
+          "CR-08",
+          -11.600836753845215
+        ],
+        [
+          "CR-04",
+          -11.602354049682617
+        ]
+      ],
+      "reranked": [
+        "IT-25",
+        "IT-40",
+        "CR-17",
+        "CR-08",
+        "CR-04"
+      ],
+      "action": "Human review",
+      "reason": "Weak match or competing clauses",
+      "expected": null
+    },
+    {
+      "question": "What is our policy on travel expenses?",
+      "days": 5,
+      "keyword": [],
+      "dense": [
+        "IT-25",
+        "IT-40",
+        "OP-12",
+        "DS-02",
+        "OP-13",
+        "OP-21"
+      ],
+      "hybrid": [
+        "IT-25",
+        "IT-40",
+        "OP-12",
+        "DS-02",
+        "OP-13"
+      ],
+      "ranked": [
+        [
+          "IT-40",
+          -11.554023742675781
+        ],
+        [
+          "IT-25",
+          -11.560483932495117
+        ],
+        [
+          "OP-13",
+          -11.572789192199707
+        ],
+        [
+          "OP-12",
+          -11.592844009399414
+        ],
+        [
+          "DS-02",
+          -11.60507869720459
+        ]
+      ],
+      "reranked": [
+        "IT-40",
+        "IT-25",
+        "OP-13",
+        "OP-12",
+        "DS-02"
+      ],
+      "action": "Human review",
+      "reason": "Weak match or competing clauses",
+      "expected": null
+    }
+  ]
+}

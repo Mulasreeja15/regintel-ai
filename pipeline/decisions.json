@@ -1,0 +1,194 @@
+[
+  {
+    "route": "draft",
+    "reason": "Shorten by 7 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 2 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Deadline already met by policy",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "Weak match or competing clauses",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Ask reviewer to resolve uncertainty"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "Weak match or competing clauses",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Ask reviewer to resolve uncertainty"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "No second vote for this clause",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Request second opinion from dense index"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 7 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 5 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "Weak match or competing clauses",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Ask reviewer to resolve uncertainty"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "Weak match or competing clauses",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Ask reviewer to resolve uncertainty"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 4 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 1 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 1 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Deadline already met by policy",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Deadline already met by policy",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "draft",
+    "reason": "Shorten by 6 day(s)",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Verify quoted text against source ID",
+      "Prepare evidence for reviewer"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "Weak match or competing clauses",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Ask reviewer to resolve uncertainty"
+    ]
+  },
+  {
+    "route": "escalate",
+    "reason": "Weak match or competing clauses",
+    "trace": [
+      "Retrieve six candidates per index",
+      "Fuse ranks",
+      "Rerank five clauses",
+      "Ask reviewer to resolve uncertainty"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+ "policies":{
+ "IT-17":"Notify affected customers of a security incident within 10 days.",
+ "IT-22":"Update the internal incident register within 2 days.",
+ "OP-12":"Acknowledge customer complaints in writing within 7 days.",
+ "OP-13":"Resolve a customer complaint and send a final decision within 30 days.",
+ "CR-04":"Send loan disclosures to new borrowers within 3 days.",
+ "CR-08":"Send the rejection notice for a declined credit application within 14 days.",
+ "DS-02":"Respond to a request for a copy of personal data within 15 days.",
+ "DS-09":"Erase personal data after a verified deletion request within 21 days.",
+ "OP-21":"Return a duplicate card payment to the customer within 5 days.",
+ "IT-25":"Revoke account access for departing staff within 1 day.",
+ "IT-40":"Notify the external regulator of a security incident within 4 days.",
+ "CR-17":"Provide an updated loan balance statement within 6 days."
+ },
+ "cases":[
+ ["Notify affected customers of a security incident",3,"IT-17"],
+ ["Acknowledge customer complaints",5,"OP-12"],
+ ["Send loan disclosures to new borrowers",4,"CR-04"],
+ ["When do we tell clients about a breach?",2,"IT-17"],
+ ["Report a breach to the regulator",2,"IT-40"],
+ ["How quickly must a complaint be resolved?",20,"OP-13"],
+ ["Delete my personal information",14,"DS-09"],
+ ["Request a copy of personal data",10,"DS-02"],
+ ["Pay back a double charge on a card",4,"OP-21"],
+ ["Remove login permissions when an employee leaves",1,"IT-25"],
+ ["Notice for a declined credit application",10,"CR-08"],
+ ["Get an updated loan balance statement",5,"CR-17"],
+ ["Update the internal incident register",1,"IT-22"],
+ ["Customer complaint acknowledgement letter",7,"OP-12"],
+ ["How long to tell borrowers about their loan terms?",3,"CR-04"],
+ ["Erasure of data after deletion request",15,"DS-09"],
+ ["Can I reserve a conference room?",1,null],
+ ["What is our policy on travel expenses?",5,null]
+ ]
+}

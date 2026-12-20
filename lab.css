@@ -13,3 +13,12 @@
 .lab button[aria-pressed=true]{background:var(--a);color:var(--bg)}
 @media(max-width:740px){.lab .pair{display:block}.lab select{font-size:14px}}
 table{width:100%;font-size:14px;text-align:center;border-collapse:collapse}td,th{border:1px solid var(--line);padding:4px}.lab details{overflow:auto}.lab>a{display:inline-block;margin-top:16px;font-size:15px}
+.study{background:var(--bg);border:1px solid var(--line);padding:18px;border-radius:12px;margin:20px 0;line-height:1.52;font-size:15px}
+.study .stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin:12px 0}
+.study .stats b{display:block;font-size:24px;color:var(--a)}
+.study .stats span{font-size:14px;color:var(--text)}
+.study .explain{line-height:1.6;color:var(--text);margin:12px 0}
+.study select{max-width:100%;text-overflow:ellipsis}
+.study img{width:132px;height:132px;border-radius:8px}
+.study .heat{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.study .heat div{flex:1;min-width:165px}
