@@ -2,6 +2,23 @@
 
 **When two search methods disagree, should the system still suggest a policy edit?** RegIntel turns that question into a review queue. A draft needs a retrievable source, a clear deadline and enough agreement between rankers.
 
+## Who can approve a policy change?
+
+[LangGraph workflow](pipeline/workflow.py) checks the quoted source, recalculates the deadline, then asks an independent review rule to verify rank agreement. Unsupported cases exit early. A supported draft pauses for a named reviewer who can approve, reject or request revision. The graph uses deterministic checks and an in-memory checkpoint. Decisions last for the current run and never change a policy automatically.
+
+From pipeline, replay the stored ranking outputs without an API key or model download.
+
+    pip install -r workflow-requirements.txt
+    python workflow.py --case 1 --interactive
+    python workflow.py --case 6
+    python -m unittest test_workflow
+
+For fresh retrieval, also install the existing pipeline dependencies and configure the search backend below. Then use the following command.
+
+    python workflow.py --question "When do we notify customers about a security incident?" --days 3 --interactive
+
+The 18 fictional cases yielded **11 drafts awaiting a decision and 7 escalations**. Case 6 shows a tradeoff. The reranker selected the expected clause, but both other rankings favored another clause. The workflow escalated it. These are replay results, separate from the PrivacyQA benchmark. Tests also simulate altered quotes, conflicting actions, missing candidates and all three human decisions.
+
 ## Can search find evidence in real policies?
 
 The [PrivacyQA test split](https://github.com/AbhilashaRavichander/PrivacyQA_EMNLP) contains 400 questions across eight policies. For each question, search covers sentences in its own policy. A sentence qualifies when relevant votes outnumber irrelevant votes. **272 questions** have at least one qualifying sentence. The other 128 are excluded from hit rates and remain an open abstention test.

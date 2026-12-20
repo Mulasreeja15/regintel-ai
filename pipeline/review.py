@@ -2,7 +2,6 @@
 
 import json
 from pathlib import Path
-from evaluate import run
 
 
 class ReviewAgent:
@@ -32,6 +31,8 @@ class ReviewAgent:
 
 
 def inspect(question, days):
+    from evaluate import run
+
     if not question.strip() or days < 1:
         raise ValueError("Supply a question and positive day count")
     policies = json.loads(Path("cases.json").read_text())["policies"]
