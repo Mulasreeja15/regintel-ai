@@ -2,7 +2,37 @@
 
 **When two search methods disagree, should the system still suggest a policy edit?** RegIntel turns that question into a review queue. A draft needs a retrievable source, a clear deadline and enough agreement between rankers.
 
+## Can search find evidence in real policies?
+
+The [PrivacyQA test split](https://github.com/AbhilashaRavichander/PrivacyQA_EMNLP) contains 400 questions across eight policies. For each question, search covers sentences in its own policy. A sentence qualifies when relevant votes outnumber irrelevant votes. **272 questions** have at least one qualifying sentence. The other 128 are excluded from hit rates and remain an open abstention test.
+
+| Retrieval method | Hit at 1 | Hit within 5 | MRR at 5 |
+| --- | ---: | ---: | ---: |
+| BM25 | 30 | 88 | 0.1869 |
+| MiniLM | 70 | 134 | 0.3447 |
+| Rank fusion | 61 | 133 | 0.3093 |
+| Cross-encoder reranking | 54 | 123 | 0.2926 |
+| Consensus | 61 | 124 | 0.3099 |
+| E5-small-v2 | 61 | 134 | 0.3222 |
+| MiniLM with query and passage prefixes | 72 | 141 | 0.3547 |
+
+Each hit counts a question with relevant evidence at the indicated depth. MRR averages the reciprocal of the first relevant rank, with zero for misses. Prefixed MiniLM found evidence for **51.8%** within five results and missed 131 questions. This exploratory comparison uses the same test split for model selection. It measures retrieval only. Deadline extraction and approval decisions have separate fictional tests below.
+
+After installing pipeline/requirements.txt, run from the pipeline directory. The benchmark downloads and verifies the source dataset. For local policy search use one clause per line in a UTF-8 text file.
+
+    python privacyqa.py
+    python passage.py --benchmark
+    python passage.py --benchmark --e5
+    python passage.py --policy clauses.txt --question "When must customers be notified?"
+    python -m unittest test_retrieval
+
+[Ranking results](pipeline/privacyqa.json) · [Prefixed MiniLM](pipeline/prefixed.json) · [E5](pipeline/e5.json)
+
 ## Live browser demo
+
+Import a small text file, inspect the five closest clauses and export line-numbered evidence as JSON. The browser uses standard MiniLM. The Python command uses prefixed MiniLM by default and accepts --e5.
+
+![Search results with source lines and export](docs/review.png)
 
 Ask a new question against 12 sample policies or paste up to 24 clauses. The browser uses MiniLM cosine similarity with an English WordPiece tokenizer and a 128-token cap. The hybrid ranking and review workflow runs separately in Python. Inputs stay on the device. From the repository root, run the following with Python 3 and open http://localhost:8000. The setup script downloads hash-verified model and runtime files.
 

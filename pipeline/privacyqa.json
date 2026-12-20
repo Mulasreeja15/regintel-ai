@@ -1,0 +1,33 @@
+{
+  "questions": 400,
+  "policies": 8,
+  "scorable": 272,
+  "no_majority_match": 128,
+  "scores": {
+    "bm25": {
+      "hit1": 30,
+      "hit5": 88,
+      "mrr5": 0.1869
+    },
+    "dense": {
+      "hit1": 70,
+      "hit5": 134,
+      "mrr5": 0.3447
+    },
+    "fusion": {
+      "hit1": 61,
+      "hit5": 133,
+      "mrr5": 0.3093
+    },
+    "reranked": {
+      "hit1": 54,
+      "hit5": 123,
+      "mrr5": 0.2926
+    },
+    "consensus": {
+      "hit1": 61,
+      "hit5": 124,
+      "mrr5": 0.3099
+    }
+  }
+}

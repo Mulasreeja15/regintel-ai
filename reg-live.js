@@ -1,6 +1,27 @@
 (()=>{
 const form=document.querySelector('#liveSearch'),out=document.querySelector('#liveHits'),box=document.querySelector('#policyText')
 let session,vocab,cache
+const file=document.querySelector('#readPolicy')
+const reset=document.querySelector('#resetPolicy')
+const save=document.querySelector('#saveResults')
+let report
+function resetReport(){out.replaceChildren();save.hidden=true;report=null}
+form.oninput=resetReport
+file.onchange=async()=>{
+ const selected=file.files[0]
+ if(!selected)return
+ if(selected.size>8500){out.textContent='Choose a small UTF-8 text file (up to 8,500 bytes).';return}
+ box.value=await selected.text()
+ resetReport()
+}
+reset.onclick=()=>{box.value='';file.value='';cache=null;resetReport()}
+save.onclick=()=>{
+ if(!report)return
+ const a=document.createElement('a')
+ a.download='policy-evidence.json'
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}))
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
 function tokens(s){
  const pieces=[]
  const words=s.normalize('NFD').toLowerCase().replace(/[\u0300-\u036f]/g,'').match(/[a-z0-9]+|[^\sa-z0-9]/g)||[]
@@ -34,9 +55,12 @@ async function embed(s){
 form.onsubmit=async event=>{
  event.preventDefault()
  const q=form.elements.query.value.trim(),raw=box.value.trim()
- const clauses=raw?raw.split(/\n+/).map(s=>s.trim()).filter(Boolean):sample
+ const source=raw?box.value.split(/\n/):sample
+ const lines=source.map((t,i)=>({text:t.trim(),line:i+1})).filter(r=>r.text)
+ const clauses=lines.map(r=>r.text)
+ resetReport()
  if(!q||!clauses.length||clauses.length>24||clauses.some(t=>t.length>350)){out.textContent='Use a question and up to 24 clauses of 350 characters each.';return}
- const button=form.querySelector('button');button.disabled=true
+ const controls=Array.from(form.elements);controls.forEach(el=>el.disabled=true)
  try{
   out.textContent='Loading MiniLM locally…'
   ort.env.wasm.numThreads=1
@@ -55,15 +79,20 @@ form.onsubmit=async event=>{
    cache={raw,vectors}
   }
   const query=await embed(q)
-  const scores=cache.vectors.map((v,i)=>({t:clauses[i],score:v.reduce((a,b,k)=>a+b*query[k],0)})).sort((a,b)=>b.score-a.score)
+  const scores=cache.vectors.map((v,i)=>({line:lines[i].line,t:clauses[i],score:v.reduce((a,b,k)=>a+b*query[k],0)})).sort((a,b)=>b.score-a.score)
   out.replaceChildren()
-  for(const row of scores.slice(0,3)){
+  report={question:q,source:raw?'Custom policy':'Fictional sample',method:'MiniLM cosine similarity',matches:scores.slice(0,5)}
+  save.hidden=false
+  const caption=document.createElement('strong')
+  caption.textContent='Evidence for review · '+report.matches.length+' results'
+  out.append(caption)
+  for(const row of report.matches){
    const line=document.createElement('blockquote')
-   line.textContent=row.score.toFixed(3)+' · '+row.t
+   line.textContent='Line '+row.line+' · '+row.score.toFixed(3)+' · '+row.t
    out.append(line)
   }
  }catch(e){out.textContent='Model unavailable. Serve over HTTP with runtime assets installed and retry.';console.error(e)}
- finally{button.disabled=false}
+ finally{controls.forEach(el=>el.disabled=false)}
 }
 const sample=["IT-17 \u00b7 Notify affected customers of a security incident within 10 days.", "IT-22 \u00b7 Update the internal incident register within 2 days.", "OP-12 \u00b7 Acknowledge customer complaints in writing within 7 days.", "OP-13 \u00b7 Resolve a customer complaint and send a final decision within 30 days.", "CR-04 \u00b7 Send loan disclosures to new borrowers within 3 days.", "CR-08 \u00b7 Send the rejection notice for a declined credit application within 14 days.", "DS-02 \u00b7 Respond to a request for a copy of personal data within 15 days.", "DS-09 \u00b7 Erase personal data after a verified deletion request within 21 days.", "OP-21 \u00b7 Return a duplicate card payment to the customer within 5 days.", "IT-25 \u00b7 Revoke account access for departing staff within 1 day.", "IT-40 \u00b7 Notify the external regulator of a security incident within 4 days.", "CR-17 \u00b7 Provide an updated loan balance statement within 6 days."]
 })()
