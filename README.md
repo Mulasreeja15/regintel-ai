@@ -10,6 +10,10 @@ Review queue · Source clause · Rank disagreement
 
 Download [explore.html](explore.html) and open it in a browser to explore these saved results offline.
 
+## Does a bigger encoder help?
+
+Twelve-layer MiniLM found relevant evidence for 147 of 272 questions in its top five. The six-layer baseline with prefixes found 141. The larger model also lost 17 previously solved questions. [Compare ten retrieval experiments and the 36 altered-draft checks](pipeline/TRIALS.md).
+
 ## Who can approve a policy change?
 
 [LangGraph workflow](pipeline/workflow.py) checks the quoted source, recalculates the deadline, then asks an independent review rule to verify rank agreement. Unsupported cases exit early. A supported draft pauses for a named reviewer who can approve, reject or request revision. The graph uses deterministic checks and an in-memory checkpoint. Decisions last for the current run and never change a policy automatically.

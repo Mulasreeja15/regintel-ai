@@ -1,0 +1,28 @@
+{
+  "single_pass": {
+    "cases": 18,
+    "drafts": 12,
+    "correct_citations": 12,
+    "escalated": 6,
+    "mutations_per_type": 12,
+    "blocked": {
+      "quote": 0,
+      "action": 0,
+      "gap": 0
+    },
+    "median_replay_ms": 0.00014
+  },
+  "review_graph": {
+    "cases": 18,
+    "drafts": 11,
+    "correct_citations": 11,
+    "escalated": 7,
+    "mutations_per_type": 12,
+    "blocked": {
+      "quote": 12,
+      "action": 12,
+      "gap": 12
+    },
+    "median_replay_ms": 20.19461
+  }
+}
