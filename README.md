@@ -1,16 +1,18 @@
-# Regulatory Intelligence with Hybrid RAG & Agentic Workflows
+# RegIntel · Reviewing policy changes against source clauses
 
-[Try RegIntel live](https://sreeja-ml-demos.lustroustrout2049.chatgpt.site/regintel) · Search sample policies or your own text and export cited passages.
+> When do we tell clients about a breach?
 
-Review proposed policy changes against the original clause. The examples below replay 18 fictional requests through the review workflow.
+In this fictional case, hybrid search found the security notification policy. The reranker put complaint resolution first. Both clauses describe deadlines, but using the wrong one would send a reviewer to the wrong policy.
 
-## Screenshots
+**RegIntel holds the draft for review.** The reviewer can trace the disputed recommendation back to its source clause before deciding what to do.
+
+[Search a policy in the browser](https://sreeja-ml-demos.lustroustrout2049.chatgpt.site/regintel) or [replay the approval workflow in Python](#who-can-approve-a-policy-change).
+
+## From the review queue to the disputed clause
 
 <img width="32%" alt="Review queue" src="screen0.jpg"> <img width="32%" alt="Source clause" src="screen1.jpg"> <img width="32%" alt="Rank disagreement" src="screen2.jpg"> 
 
-Review queue · Source clause · Rank disagreement
-
-Download [explore.html](explore.html) and open it in a browser to explore these saved results offline.
+[Open the offline replay](explore.html) by downloading the file and opening it in a browser. Follow a request from the queue to the quoted passage, then compare the rankings.
 
 ## Does a bigger encoder help?
 
@@ -71,11 +73,11 @@ Ask a new question against 12 sample policies or paste up to 24 clauses. The bro
 
 
 
-## Where the review gate matters
+## When the reranker gets it right
 
-For “When do we tell clients about a breach?”, hybrid search finds the correct security notification policy. The cross-encoder instead ranks complaint resolution first. The confidence gate holds the case for review.
+“How quickly must a complaint be resolved?” exposes the opposite failure. Fusion picks the acknowledgement deadline. Reranking finds the resolution clause, but the dense index disagrees. The draft still goes to review.
 
-For “How quickly must a complaint be resolved?”, fusion selects the acknowledgement policy. Reranking finds the resolution clause. The second-opinion check holds the draft when the dense index disagrees.
+That extra review is the cost of the agreement rule. Measuring retrieval alone would miss it.
 
 ## Results on fictional policy cases
 
