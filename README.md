@@ -14,7 +14,7 @@ In this fictional case, hybrid search found the security notification policy. Th
 
 **RegIntel holds the draft for review.** The reviewer can trace the disputed recommendation back to its source clause before deciding what to do.
 
-[Search a policy in the browser](https://sreeja-ml-demos.lustroustrout2049.chatgpt.site/regintel) or [replay the approval workflow in Python](#who-can-approve-a-policy-change).
+[Search a policy in the browser](https://mulasreeja15.github.io/regintel-ai/) or [replay the approval workflow in Python](#who-can-approve-a-policy-change).
 
 ## From the review queue to the disputed clause
 
