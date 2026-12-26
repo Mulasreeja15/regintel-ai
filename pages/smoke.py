@@ -23,6 +23,10 @@ with TemporaryDirectory() as root:
             assert page.locator("#policyText").count() == 1
             assert page.request.get(base + "/regintel-ai/runtime/vocab.txt").ok
             assert page.request.get(base + "/regintel-ai/runtime/model_quint8_avx2.onnx").ok
+            page.locator('#liveSearch [name="query"]').fill("When do we notify customers of a security incident?")
+            page.locator("#liveSearch").evaluate("(form) => form.requestSubmit()")
+            page.locator("#liveHits blockquote").first.wait_for(timeout=120000)
+            assert page.locator("#liveHits blockquote").count() == 5
             assert not errors and not missing, (errors, missing)
             browser.close()
     finally:
