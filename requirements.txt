@@ -1,0 +1,1 @@
+# Browser server uses standard library. Model dependencies are in pipeline/requirements.txt.

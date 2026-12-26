@@ -1,3 +1,11 @@
+---
+title: RegIntel
+sdk: docker
+app_port: 7860
+colorFrom: purple
+colorTo: gray
+---
+
 # RegIntel · Reviewing policy changes against source clauses
 
 > When do we tell clients about a breach?
@@ -129,3 +137,12 @@ BM25 ranks four fictional policy clauses. A calendar-day comparison checks the d
 Run `node test.cjs` to check retrieval, deadline comparisons and review flags. Run `python compare.py` to regenerate the edits in `changes.js`.
 
 [Third-party notices](RegIntel-NOTICE.txt)
+
+
+## Hugging Face Spaces (prepared, not deployed)
+
+Use a Docker Space, CPU Basic. Copy this branch into the Space repository (not Git metadata). Copy spaces/Dockerfile to Dockerfile at the Space root; existing local Docker workflows remain unchanged. No API keys required. Never upload .env, credentials, private datasets or untrusted artifacts.
+
+Local check: `docker build -f spaces/Dockerfile -t demo-space .` then `docker run --rm -p 7860:7860 demo-space`. Open http://localhost:7860/. Test before updating the portfolio link. Evaluation results are not production measurements.
+
+Build downloads checksum-verified MiniLM and ONNX assets using setup_browser.py. Test sample query, local text import, citations and JSON export. The browser uses standard MiniLM; the separate Python hybrid/approval pipeline is not hosted.
